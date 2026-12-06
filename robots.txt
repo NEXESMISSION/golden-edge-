@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /pointili
+Disallow: /admin
+Disallow: /api/

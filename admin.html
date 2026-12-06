@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لوحة الإدارة · golden edge</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#120E17">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/admin.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="st" viewBox="0 0 20 20"><path d="M10 0C11 6 14 9 20 10C14 11 11 14 10 20C9 14 6 11 0 10C6 9 9 6 10 0Z"/></symbol>
+</defs></svg>
+
+<div class="login" id="login" hidden>
+ <form class="lbox" id="lform" novalidate>
+  <span class="wm">golden<svg><use href="#st"/></svg> edge</span>
+  <h1>لوحة الإدارة</h1>
+  <label for="lemail">الإيميل</label><input id="lemail" type="email" autocomplete="username" dir="ltr" required>
+  <label for="lpass">كلمة السر</label><input id="lpass" type="password" autocomplete="current-password" dir="ltr" required>
+  <p class="err" id="lerr" role="alert"></p>
+  <button class="b gold" type="submit">ادخل</button>
+ </form>
+</div>
+
+<div class="app" id="app" hidden>
+ <header class="top">
+  <div class="tl"><span class="wm">golden<svg><use href="#st"/></svg> edge</span><span class="live" id="live" title="الناس اللي في الموقع في آخر 5 دقايق"><i></i><b>0</b> توّا</span></div>
+  <nav class="tabs" id="tabs">
+   <button type="button" data-tab="stats" aria-pressed="true">الأرقام</button>
+   <button type="button" data-tab="leads">الطلبات <span class="badge" id="nl" hidden></span></button>
+   <button type="button" data-tab="visits">الزيارات</button>
+   <button type="button" data-tab="settings">البيكسل والإعدادات</button>
+  </nav>
+  <div class="tr">
+   <div class="range" id="range">
+    <button type="button" data-r="today">اليوم</button><button type="button" data-r="7" aria-pressed="true">7 أيام</button><button type="button" data-r="30">30 يوم</button><button type="button" data-r="90">3 شهور</button><button type="button" data-r="all">الكل</button>
+   </div>
+   <label class="tg" title="زيارات التجربة: من الجهاز متاعك ولاّ من الكمبيوتر وقت الخدمة"><input type="checkbox" id="tests"><span>التجارب</span></label>
+   <button class="b ghost sm" type="button" id="refresh" title="حدّث">↻</button>
+   <button class="b ghost sm" type="button" id="logout">اخرج</button>
+  </div>
+ </header>
+
+ <main>
+  <section data-panel="stats">
+   <div class="kpis" id="kpis"></div>
+   <div class="row2">
+    <div class="card"><div class="ch"><h2>الزوّار</h2><span class="sub" id="chSub"></span></div><div class="chart" id="chV"></div></div>
+    <div class="card"><div class="ch"><h2>التواصل</h2><span class="lg"><i class="c1"></i>واتساب <i class="c2"></i>تليفون <i class="c3"></i>طلبات</span></div><div class="chart" id="chC"></div></div>
+   </div>
+   <div class="card"><div class="ch"><h2>من الزيارة للطلب</h2><span class="sub">كل واحد يتحسب مرّة</span></div><div class="funnel" id="funnel"></div></div>
+   <div class="grid" id="tables"></div>
+  </section>
+
+  <section data-panel="leads" hidden>
+   <div class="bar">
+    <input id="lq" type="search" placeholder="لوّج: اسم، نومرو، مشروع، حملة…">
+    <select id="lst"><option value="">الكل (من غير السبام)</option><option value="new">جداد</option><option value="contacted">كلّمناهم</option><option value="serious">جدّيين</option><option value="won">تمّت</option><option value="lost">ما تمّتش</option><option value="spam">سبام</option><option value="all">الكل مع السبام</option></select>
+    <button class="b ghost sm" type="button" id="csv">نزّل Excel (CSV)</button>
+   </div>
+   <div class="leads" id="leads"></div>
+  </section>
+
+  <section data-panel="visits" hidden>
+   <div class="bar">
+    <div class="chips" id="vtype"><button type="button" data-t="" aria-pressed="true">الكل</button><button type="button" data-t="view">زيارات</button><button type="button" data-t="click">واتساب / تليفون</button><button type="button" data-t="sheet">فتحو فورم</button><button type="button" data-t="lead">طلبات</button><button type="button" data-t="leave">خرجو</button></div>
+    <span class="sub">تتحدّث وحدها كل 20 ثانية</span>
+   </div>
+   <div class="card flush"><div class="tw"><table class="tbl" id="vt"></table></div></div>
+  </section>
+
+  <section data-panel="settings" hidden>
+   <div class="sgrid">
+    <form class="card set" id="sMeta">
+     <h2>بيكسل Meta <small>فيسبوك وإنستغرام</small></h2>
+     <p class="hint">Events Manager ← Data sources ← اختار البيكسل ← الرقم (Pixel ID). كي تحطّو هنا، الموقع يبدا يبعث الزيارات والنقرات والطلبات لفيسبوك وحدو، من غير ما نبدّلو حتّى سطر.</p>
+     <label for="meta_pixel_id">Pixel ID</label><input id="meta_pixel_id" dir="ltr" inputmode="numeric" placeholder="1234567890123456">
+     <label for="meta_capi_token">Conversions API — Access token <small>(اختياري، يقوّي القياس: Events Manager ← Settings ← Conversions API ← Generate access token)</small></label>
+     <input id="meta_capi_token" dir="ltr" type="password" autocomplete="off" placeholder="EAAG…">
+     <label for="meta_test_code">Test event code <small>(كان تحب تجرّب في Test events، فرّغو من بعد)</small></label><input id="meta_test_code" dir="ltr" placeholder="TEST12345">
+     <div class="act"><button class="b gold" type="submit">سجّل</button><button class="b ghost" type="button" id="capiTest">جرّب الإرسال لفيسبوك</button><button class="b ghost" type="button" id="capiClear">امسح التوكن</button></div>
+     <p class="msg" id="mMeta"></p>
+     <div class="evlist"><b>شنوّة يتبعث لفيسبوك:</b> PageView (كل زيارة) · ViewContent (صفحة Pointili) · Contact (ضغطة واتساب ولاّ تليفون) · Lead (كل طلب من الفورم، مع النومرو مشفّر).</div>
+    </form>
+    <form class="card set" id="sOther">
+     <h2>بيكسلات أخرى</h2>
+     <label for="tiktok_pixel_id">TikTok Pixel ID</label><input id="tiktok_pixel_id" dir="ltr" placeholder="C1A2B3C4D5E6F7G8H9I0">
+     <label for="ga4_id">Google Analytics 4 — Measurement ID</label><input id="ga4_id" dir="ltr" placeholder="G-XXXXXXXXXX">
+     <div class="act"><button class="b gold" type="submit">سجّل</button></div>
+     <p class="msg" id="mOther"></p>
+    </form>
+    <div class="card set">
+     <h2>روابط الإعلانات</h2>
+     <p class="hint">حطّ هالسطر في «URL parameters» متاع كل إعلان في Meta Ads، باش تعرف هنا أنهي حملة وأنهي إعلان جاب الزوّار والطلبات:</p>
+     <div class="copy"><code id="metaParams" dir="ltr">utm_source=facebook&amp;utm_medium=paid&amp;utm_campaign={{campaign.name}}&amp;utm_content={{ad.name}}</code><button class="b ghost sm" type="button" data-copy="metaParams">انسخ</button></div>
+     <p class="hint">ولاّ اعمل رابط بيدك:</p>
+     <div class="ub">
+      <select id="uSrc"><option>facebook</option><option>instagram</option><option>tiktok</option><option>google</option><option>whatsapp</option></select>
+      <input id="uCamp" placeholder="اسم الحملة" dir="auto"><input id="uAd" placeholder="اسم الإعلان (اختياري)" dir="auto">
+      <select id="uPage"><option value="/">الصفحة الرئيسية</option><option value="/pointili">صفحة Pointili</option></select>
+     </div>
+     <div class="copy"><code id="uOut" dir="ltr"></code><button class="b ghost sm" type="button" data-copy="uOut">انسخ</button></div>
+    </div>
+    <div class="card set">
+     <h2>زياراتك إنت</h2>
+     <p class="hint">باش الأرقام تبقى نظيفة، زياراتك من الجهاز هذا تتحسب «تجربة» وما تدخلش في الأرقام.</p>
+     <p class="msg" id="mSelf"></p>
+     <div class="act"><button class="b ghost" type="button" id="selfToggle"></button></div>
+     <p class="hint">في تليفون آخر: حلّ الموقع مرّة بـ <code dir="ltr">?ge_test=1</code> في آخر الرابط.</p>
+    </div>
+   </div>
+  </section>
+ </main>
+</div>
+
+<div class="modal" id="jm" hidden><div class="mbox"><header><h3>مسار الزائر</h3><button class="b ghost sm" type="button" data-close>✕</button></header><div id="jbody"></div></div></div>
+<div class="tip" id="tip" hidden></div>
+<script src="assets/admin.js"></script>
+</body>
+</html>

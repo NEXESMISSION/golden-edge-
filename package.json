@@ -1,0 +1,6 @@
+{
+  "name": "golden-edge-site",
+  "private": true,
+  "type": "module",
+  "description": "golden edge — static site + Vercel functions (api/). No build step."
+}
