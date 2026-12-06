@@ -830,3 +830,6 @@ html[dir=rtl] .dk{padding:0 16px 0 20px}
 .fin .fnote .price{display:block;font-size:22px;margin:0 0 6px}
 .hcb .nm small.pr{color:#F3E2B8;font-weight:700;opacity:1}
 .sheet dd .price{margin:0;font-size:20px;display:inline-block}
+
+/* gold gradient words: the dots under ي (and other low marks) sit below the inline box and were not painted («فى»). Pad the painted area, not the layout (6 Dec) */
+html .gt,html h1 em,html h2 em,html h3 em,html .phero .h1b em,html .sellbox h2 em,html .msn h2 em,html .deal .neg,html[lang=ar] h1 em,html[lang=ar] h2 em,html[lang=ar] h3 em{padding-block:.14em .34em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
