@@ -823,3 +823,10 @@ html[dir=rtl] .dk{padding:0 16px 0 20px}
 .modal .talk .ic{color:var(--gold2)}
 .modal .talk:hover{border-color:rgba(235,211,160,.4)}
 
+
+/* the asking price (6 Dec: listed at 2 500 DT) */
+.price{font-weight:700;font-size:18px;color:#F3E2B8;margin:14px 0 0;letter-spacing:.01em}
+.price .n{font-size:22px}
+.fin .fnote .price{display:block;font-size:22px;margin:0 0 6px}
+.hcb .nm small.pr{color:#F3E2B8;font-weight:700;opacity:1}
+.sheet dd .price{margin:0;font-size:20px;display:inline-block}

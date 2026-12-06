@@ -24,7 +24,7 @@ window.PT = {
    ]
   ],
   "asof": "أرقام حقيقية، 2 ديسمبر 2026 · من غير حسابات تجريبية",
-  "saleTag": "السوم قابل للتفاوض",
+  "saleTag": "السوم: 2 500 DT",
   "saleLine": "نسمع العروض الجدية، ونعملك ديمو مباشر للمشروع.",
   "saleBig": "للبيع",
   "trust": "تسليم كامل: الكود، الدومين والمرافقة التقنية",
@@ -182,8 +182,8 @@ window.PT = {
   "dealS": "البيعة تصير عن طريق golden edge: تعاين المشروع، تتثبّت من الأرقام وتقدّم عرضك. ونحنا نتبّعو معاك كل خطوة حتى التسليم.",
   "dealTag": "عن طريق golden edge · بعقد مكتوب",
   "dealName": "Pointili للبيع",
-  "dealNeg": "السوم قابل للتفاوض",
-  "dealLine": "ما فماش سوم نهائي محدّد. نستقبلو العروض الجدية.",
+  "dealNeg": "السوم: 2 500 DT",
+  "dealLine": "السوم: 2 500 DT.",
   "nextT": "شنوّة يصير من بعد؟",
   "next": [
    "تشوف الديمو.",
@@ -268,7 +268,7 @@ window.PT = {
    ]
   ],
   "asof": "Chiffres réels au 2 décembre 2026 · comptes de test exclus",
-  "saleTag": "Prix négociable",
+  "saleTag": "Prix : 2 500 DT",
   "saleLine": "Nous étudions les offres sérieuses et vous faisons une démo en direct du projet.",
   "saleBig": "À vendre",
   "trust": "Remise complète : code, domaine et accompagnement technique",
@@ -426,8 +426,8 @@ window.PT = {
   "dealS": "La vente passe par golden edge : vous examinez le projet, vérifiez les chiffres et faites votre offre. Nous suivons chaque étape avec vous jusqu'à la passation.",
   "dealTag": "Via golden edge · Contrat écrit",
   "dealName": "Pointili à vendre",
-  "dealNeg": "Prix négociable",
-  "dealLine": "Pas de prix final imposé. Les offres sérieuses sont les bienvenues.",
+  "dealNeg": "Prix : 2 500 DT",
+  "dealLine": "Prix : 2 500 DT.",
   "nextT": "Les prochaines étapes",
   "next": [
    "Vous voyez la démo.",
@@ -512,7 +512,7 @@ window.PT = {
    ]
   ],
   "asof": "Real figures as of 2 December 2026 · test accounts excluded",
-  "saleTag": "Negotiable price",
+  "saleTag": "Price: 2 500 DT",
   "saleLine": "We welcome serious offers, and we give you a live demo of the project.",
   "saleBig": "For sale",
   "trust": "Full handover: code, domain and technical support",
@@ -670,8 +670,8 @@ window.PT = {
   "dealS": "The sale goes through golden edge: you look at the project, check the numbers and make your offer. We follow every step with you through to the handover.",
   "dealTag": "Through golden edge · Written contract",
   "dealName": "Pointili for sale",
-  "dealNeg": "Negotiable price",
-  "dealLine": "No fixed final price. Serious offers are welcome.",
+  "dealNeg": "Price: 2 500 DT",
+  "dealLine": "Price: 2 500 DT.",
   "nextT": "What happens next",
   "next": [
    "You see the demo.",
