@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#120E17">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Scaniha — منيو QR للمطاعم والقهاوي">
-<meta property="og:description" content="منيو QR للمطاعم والقهاوي في تونس، مع كارط فيدليتي وكاسة POS. للبيع عن طريق golden edge.">
+<meta property="og:description" content="منيو QR للمطاعم والقهاوي في تونس: الحريف يسكاني الكود ويشوف المنيو في تليفونو. للبيع عن طريق golden edge.">
 <meta property="og:image" content="assets/og-scaniha.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -29,7 +29,7 @@
 
 <div class="nav"><div>
  <a href="index.html" class="wm one" data-wm></a>
- <nav class="links" aria-label="Sections"><a href="#how" data-t="nHow">كيفاش تخدم</a><a href="#rest" data-t="nRest">للمطعم</a><a href="#loyal" data-t="nLoyal">الفيدليتي</a><a href="#pos" data-t="nPos">الكاسة</a><a href="#biz" data-t="nBiz">المشروع</a><a href="#deal" data-t="nDeal">البيعة</a></nav>
+ <nav class="links" aria-label="Sections"><a href="#how" data-t="nHow">كيفاش تخدم</a><a href="#rest" data-t="nRest">للمطعم</a><a href="#biz" data-t="nBiz">المشروع</a><a href="#deal" data-t="nDeal">البيعة</a></nav>
  <div class="lang" role="group" aria-label="Language"><button type="button" data-l="ar" lang="ar" aria-label="العربية">ع</button><button type="button" data-l="fr" lang="fr" aria-label="Français">FR</button><button type="button" data-l="en" lang="en" aria-label="English">EN</button></div>
  <button class="btn gold sm" type="button" data-open="demo" data-t="demoShort">اطلب ديمو خاص</button>
 </div></div>
@@ -48,7 +48,7 @@
    <span class="pmark sk"><img src="assets/img/scaniha-mark.png" alt="" width="128" height="119">Scaniha</span>
    <div class="dev l"><img src="assets/img/scaniha-menu-b.webp" alt="" data-alt="alt_menu"></div>
    <div class="dev"><img src="assets/img/scaniha-menu-c.webp" alt="" data-alt="alt_menu" fetchpriority="high"></div>
-   <div class="dev r"><img src="assets/img/scaniha-card.webp" alt="" data-alt="alt_card"></div>
+   <div class="dev r"><img src="assets/img/scaniha-menu-d.webp" alt="" data-alt="alt_menu"></div>
   </div>
  </div>
 </div></header>
@@ -75,17 +75,7 @@
   </div>
  </div></section>
 
- <section class="sec" id="loyal"><div class="wrap">
-  <div class="sh rv"><span class="mono t" data-t="nLoyal">الفيدليتي</span><h2 data-th="lT"></h2><p data-t="lS"></p></div>
-  <div class="split rev">
-   <ul class="pts" id="cu3"></ul>
-   <div class="duo stage sk rv"><div class="dev"><img src="assets/img/scaniha-card.webp" alt="" data-alt="alt_card" loading="lazy"></div><div class="dev"><img src="assets/img/scaniha-rewards.webp" alt="" data-alt="alt_rewards" loading="lazy"></div></div>
-  </div>
- </div></section>
 
- <section class="sec" id="pos"><div class="wrap">
-  <div class="card fut rv"><div><span class="mono t gt" data-t="nPos">الكاسة</span><h2 data-t="pT" style="margin-top:14px"></h2><p class="note" style="margin-top:16px" data-t="pNote"></p></div><ul class="checks" id="posl"></ul></div>
- </div></section>
 
  <section class="sec" id="biz"><div class="wrap">
   <div class="sh rv"><span class="mono t" data-t="bzEy">من ناحية المشروع</span><h2 data-th="bzT"></h2><p data-t="bzS"></p></div>
@@ -119,25 +109,25 @@
 <!-- the shared buying words (demo, offer, the steps after) come from Pointili's copy file; every Scaniha line is below -->
 <script src="assets/copy-pointili.js"></script>
 <script>
-// Scaniha, project 02 (8 Dec 2026). No roulette anywhere on this page: the wheel is Pointili's (his call, 8 Dec). Facts from scaniha.com (home, features, pricing, about). No usage numbers: the site shows none.
+// Scaniha, project 02 (8 Dec 2026). Sold as a QR menu ONLY: no roulette, no loyalty card, no POS (his calls, 8 Dec; loyalty is Pointili's). Facts from scaniha.com (home, features, pricing, about). No usage numbers: the site shows none.
 // PRICE: the asking price in DT, as text ("2 500"). null = «on request» everywhere on this page and on the home card.
 const PRICE = null;
 // Words: [English, French, Tunisian]. Claude's draft, in the site's own words; to be checked with ChatGPT like the rest.
 window.PAGE = {
  T: {
   title: ["Scaniha — a QR menu for restaurants and cafés · golden edge", "Scaniha — le menu QR des restaurants et cafés · golden edge", "Scaniha — منيو QR للمطاعم والقهاوي · golden edge"],
-  desc: ["A QR menu for restaurants and cafés in Tunisia, with a loyalty card and a POS. For sale through golden edge.", "Un menu QR pour restaurants et cafés en Tunisie, avec carte de fidélité et caisse POS. À vendre via golden edge.", "منيو QR للمطاعم والقهاوي في تونس، مع كارط فيدليتي وكاسة POS. للبيع عن طريق golden edge."],
+  desc: ["A QR menu for restaurants and cafés in Tunisia: the customer scans and reads the menu on their phone. For sale through golden edge.", "Un menu QR pour restaurants et cafés en Tunisie : le client scanne et consulte le menu sur son téléphone. À vendre via golden edge.", "منيو QR للمطاعم والقهاوي في تونس: الحريف يسكاني ويشوف المنيو في تليفونو. للبيع عن طريق golden edge."],
   proj: ["Project 02", "Projet 02", "المشروع 02"],
-  nHow: ["How it works", "Comment ça marche", "كيفاش تخدم"], nRest: ["For the restaurant", "Pour le restaurant", "للمطعم"], nLoyal: ["Loyalty", "Fidélité", "الفيدليتي"], nPos: ["The POS", "La caisse", "الكاسة"],
+  nHow: ["How it works", "Comment ça marche", "كيفاش تخدم"], nRest: ["For the restaurant", "Pour le restaurant", "للمطعم"],
   nBiz: ["The model", "Le modèle", "المشروع"], nDeal: ["The sale", "La vente", "البيعة"], nProd: ["The product", "Le produit", "المنتوج"], whEy: ["The idea", "L'idée", "الفكرة"],
   ph1: ["The restaurant's menu, <em>one scan away.</em>", "Le menu du restaurant, <em>en un scan.</em>", "المنيو متاع المطعم، <em>في سكان واحد.</em>"],
   whatS: ["A QR menu for restaurants and cafés in Tunisia: the customer scans the code on the table and reads the menu on their phone, with no app to install.", "Un menu QR pour les restaurants et cafés en Tunisie : le client scanne le code sur la table et consulte le menu sur son téléphone, sans application.", "منيو QR للمطاعم والقهاوي في تونس: الحريف يسكاني الكود اللي على الطاولة ويشوف المنيو في تليفونو، من غير ما يصبّ حتّى أبليكاسيون."],
   pSee: ["See how it works", "Voir comment ça marche", "شوف كيفاش تخدم"],
   whatT: ["What is Scaniha?", "Qu'est-ce que Scaniha ?", "شنوّة هي Scaniha؟"],
   pts: [
-   [["qr", "One scan, the menu opens", "From the phone's camera, in the browser. Nothing to download."], ["wrench", "Changes show at once", "Dishes, prices and photos change from the dashboard, and customers see it straight away."], ["loyalty", "More than a menu", "A Wi-Fi QR, a loyalty card with points, and a separate POS."]],
-   [["qr", "Le menu s'ouvre en un scan", "Depuis l'appareil photo, dans le navigateur. Rien à télécharger."], ["wrench", "Les changements sont immédiats", "Plats, prix et photos se modifient depuis le tableau de bord, et les clients le voient tout de suite."], ["loyalty", "Plus qu'un menu", "Un QR Wi-Fi, une carte de fidélité à points, et une caisse POS à part."]],
-   [["qr", "سكان واحد والمنيو يتحلّ", "بكاميرا التليفون، في البراوزر. ما ثمّاش حتّى شي باش يتحمّل."], ["wrench", "التبديل يبان طول", "الأطباق، الأسوام والتصاور يتبدّلو من لوحة الإدارة، والحرفاء يشوفوهم طول."], ["loyalty", "أكثر من منيو", "كود QR للويفي، كارط فيدليتي بالنقاط، وكاسة POS وحدها."]]
+   [["qr", "One scan, the menu opens", "From the phone's camera, in the browser. Nothing to download."], ["wrench", "Changes show at once", "Dishes, prices and photos change from the dashboard, and customers see it straight away."], ["flag", "Made for Tunisian restaurants", "Menus and dashboard in French, prices in dinars."]],
+   [["qr", "Le menu s'ouvre en un scan", "Depuis l'appareil photo, dans le navigateur. Rien à télécharger."], ["wrench", "Les changements sont immédiats", "Plats, prix et photos se modifient depuis le tableau de bord, et les clients le voient tout de suite."], ["flag", "Pensé pour les restaurants tunisiens", "Menus et tableau de bord en français, prix en dinars."]],
+   [["qr", "سكان واحد والمنيو يتحلّ", "بكاميرا التليفون، في البراوزر. ما ثمّاش حتّى شي باش يتحمّل."], ["wrench", "التبديل يبان طول", "الأطباق، الأسوام والتصاور يتبدّلو من لوحة الإدارة، والحرفاء يشوفوهم طول."], ["flag", "معمولة للمطاعم التونسية", "المنيو ولوحة الإدارة بالفرنسي، والأسوام بالدينار."]]
   ],
   prodS: ["Scaniha lets a restaurant or café show its menu on the customer's phone, and change it whenever it likes, without printing anything again.", "Scaniha permet à un restaurant ou un café d'afficher son menu sur le téléphone du client, et de le modifier quand il veut, sans rien réimprimer.", "Scaniha تعاون المطعم ولاّ القهوة باش يعرض المنيو متاعو في تليفون الحريف، ويبدّلو وقتلّي يحب، من غير ما يطبع من جديد."],
   feats: [
@@ -151,37 +141,21 @@ window.PAGE = {
    [["8 designs de menu", "Le style qui colle à l'établissement."], ["Modifications en direct", "Prix, plats et photos changent en quelques secondes."], ["Vues du menu", "Combien de personnes ont ouvert le menu."], ["Un QR Wi-Fi", "Un second code sur le même support : les clients se connectent sans demander le mot de passe."], ["Réseaux sociaux", "Instagram, Facebook et d'autres, directement dans le menu."], ["Supports de table", "En bois ou en acrylique, un par table, commandés avec l'abonnement."]],
    [["8 ديزاينات للمنيو", "المحل يختار الشكل اللي يمشي معاه."], ["تبديل في الحين", "الأسوام، الأطباق والتصاور يتبدّلو في ثواني."], ["قدّاش من واحد شاف المنيو", "إحصائيات على الناس اللي حلّو المنيو."], ["كود QR للويفي", "كود ثاني على نفس الحامل: الحريف يكونكتي على الويفي من غير ما يسأل على الباسوورد."], ["السوشيال ميديا", "إنستغرام، فيسبوك وغيرهم، في وسط المنيو."], ["حوامل للطاولات", "حوامل بالخشب ولاّ بالأكريليك، واحد لكل طاولة، يتطلبو مع الأبونمان."]]
   ],
-  lT: ["Loyalty: <em>so customers come back.</em>", "La fidélité : <em>pour que les clients reviennent.</em>", "الفيدليتي: <em>باش الحريف يرجع.</em>"],
-  lS: ["A separate product, sold with the QR menu or on its own.", "Un produit à part, avec le menu QR ou tout seul.", "منتوج وحدو، المحل ينجم ياخذو مع المنيو ولاّ وحدو."],
-  cu: [
-   [["The card", "10 points on sign-up, with just a phone number. No app."], ["Points on every visit", "Each purchase adds points to the customer's card."], ["The shop", "Points turn into rewards the restaurant chooses."]],
-   [["La carte", "10 points offerts à l'inscription, juste avec un numéro. Sans application."], ["Des points à chaque achat", "Chaque achat ajoute des points sur la carte du client."], ["La boutique", "Les points se transforment en récompenses choisies par le restaurant."]],
-   [["الكارط", "10 نقاط كي يتسجّل، بنومرو التليفون برك. من غير أبليكاسيون."], ["نقاط مع كل شراية", "كل شراية تزيد نقاط في كارط الحريف."], ["البوتيك", "النقاط تتبدّل بكادوات يختارهم المطعم."]]
-  ],
-  pT: ["Scaniha POS: a till that runs on the hardware you already have.", "Scaniha POS : une caisse qui tourne sur votre propre matériel.", "Scaniha POS: كاسة تخدم على الماتريال اللي عندك."],
-  pNote: ["Another product under the same brand.", "Un autre produit sous la même marque.", "منتوج آخر تحت نفس الماركة."],
-  pos: [
-   [["Touch sales screen", "Grid, basket and checkout in a few taps."], ["Cash, card, change", "Change worked out for you, and a printed ticket."], ["Staff and branches", "A PIN per employee, roles, several branches and sales numbers."], ["Your own hardware", "A tablet or a PC, and the printer you already have."]],
-   [["Écran de vente tactile", "Grille, panier et encaissement en quelques touches."], ["Espèces, carte, monnaie", "Rendu-monnaie automatique et ticket imprimé."], ["Équipe et branches", "Code PIN par employé, rôles, plusieurs branches et statistiques de vente."], ["Votre matériel", "Une tablette ou un PC, et votre imprimante actuelle."]],
-   [["شاشة بيع باللمس", "الأصناف، الباني والخلاص في كم تكّة."], ["كاش، كارط والصرف", "يحسب الصرف وحدو ويطبع التيكي."], ["الخدّامة والفروع", "كود PIN لكل خدّام، أدوار، برشا فروع وإحصائيات البيع."], ["الماتريال متاعك", "تابلات ولاّ PC، والإمبريمونت اللي عندك."]]
-  ],
   bzEy: ["The business side", "Côté business", "من ناحية المشروع"],
   bzT: ["A product, <em>with its prices already set.</em>", "Un produit, <em>avec des tarifs déjà en place.</em>", "منتوج، <em>وأسوامو حاضرة.</em>"],
-  bzS: ["Scaniha sells to restaurants as a yearly or a one-time lifetime payment, and loyalty as a subscription. Payment is by bank transfer.", "Scaniha se vend aux restaurants en paiement annuel ou unique à vie, et la fidélité en abonnement. Paiement par virement bancaire.", "Scaniha تتباع للمطاعم بخلاص مرّة في العام ولاّ مرّة وحدة مدى الحياة، والفيدليتي بأبونمان. الخلاص بالتحويل البنكي."],
+  bzS: ["Scaniha sells to restaurants as a yearly or a one-time lifetime payment. Payment is by bank transfer.", "Scaniha se vend aux restaurants en paiement annuel ou unique à vie. Paiement par virement bancaire.", "Scaniha تتباع للمطاعم بخلاص مرّة في العام ولاّ مرّة وحدة مدى الحياة. الخلاص بالتحويل البنكي."],
   ask: ["On request", "Sur demande", "نحكيو عليه"],
   sheet: [
-   [["Product", "A QR menu for restaurants and cafés"], ["Market", "Tunisia · restaurants, cafés, tea rooms"], ["Products", "QR menu · loyalty card · POS"], ["Menu prices", "150 DT a year · 250 DT for life (launch prices)"], ["Loyalty prices", "45 DT a month · 90 DT for 3 months · 150 DT a year"], ["Status", "Live at scaniha.com"], ["Works on", "Any phone, in the browser · no app to install"], ["Language", "French (the menus and the dashboard)"], ["Payments", "Bank transfer; access is switched on once the transfer is checked."]],
-   [["Produit", "Menu QR pour restaurants et cafés"], ["Marché", "Tunisie · restaurants, cafés, salons de thé"], ["Produits", "Menu QR · carte de fidélité · caisse POS"], ["Prix du menu", "150 DT / an · 250 DT à vie (prix de lancement)"], ["Prix fidélité", "45 DT / mois · 90 DT / 3 mois · 150 DT / an"], ["Statut", "En ligne sur scaniha.com"], ["Fonctionne sur", "Tout téléphone, dans le navigateur · aucune app à installer"], ["Langue", "Français (menus et tableau de bord)"], ["Paiements", "Virement bancaire ; l'accès est activé après vérification."]],
-   [["المنتوج", "منيو QR للمطاعم والقهاوي"], ["السوق", "تونس · مطاعم، قهاوي وصالونات شاي"], ["المنتوجات", "المنيو · كارط الفيدليتي · الكاسة POS"], ["أسوام المنيو", "150 DT في العام · 250 DT مدى الحياة (أسوام الانطلاق)"], ["أسوام الفيدليتي", "45 DT في الشهر · 90 DT لـ3 شهور · 150 DT في العام"], ["الوضعية", "تخدم على scaniha.com"], ["التليفونات", "أي تليفون، في البراوزر · من غير أبليكاسيون"], ["اللغة", "فرنسي (المنيو ولوحة الإدارة)"], ["الخلاص", "تحويل بنكي، والأكسيس يتفعّل كي يتثبّتو من الخلاص."]]
+   [["Product", "A QR menu for restaurants and cafés"], ["Market", "Tunisia · restaurants, cafés, tea rooms"], ["Menu prices", "150 DT a year · 250 DT for life (launch prices)"], ["Status", "Live at scaniha.com"], ["Works on", "Any phone, in the browser · no app to install"], ["Language", "French (the menus and the dashboard)"], ["Payments", "Bank transfer; access is switched on once the transfer is checked."]],
+   [["Produit", "Menu QR pour restaurants et cafés"], ["Marché", "Tunisie · restaurants, cafés, salons de thé"], ["Prix du menu", "150 DT / an · 250 DT à vie (prix de lancement)"], ["Statut", "En ligne sur scaniha.com"], ["Fonctionne sur", "Tout téléphone, dans le navigateur · aucune app à installer"], ["Langue", "Français (menus et tableau de bord)"], ["Paiements", "Virement bancaire ; l'accès est activé après vérification."]],
+   [["المنتوج", "منيو QR للمطاعم والقهاوي"], ["السوق", "تونس · مطاعم، قهاوي وصالونات شاي"], ["أسوام المنيو", "150 DT في العام · 250 DT مدى الحياة (أسوام الانطلاق)"], ["الوضعية", "تخدم على scaniha.com"], ["التليفونات", "أي تليفون، في البراوزر · من غير أبليكاسيون"], ["اللغة", "فرنسي (المنيو ولوحة الإدارة)"], ["الخلاص", "تحويل بنكي، والأكسيس يتفعّل كي يتثبّتو من الخلاص."]]
   ],
   pkg: [
-   [["code", "The full source code", "The menu, the dashboard and the loyalty product."], ["globe", "The domain scaniha.com", "Where the product runs today."], ["chart", "The admin console", "Restaurants, menus and payments in one place."], ["brand", "The brand and logo", "Name, logo, visuals and the table stand designs."], ["layers", "The products", "QR menu, loyalty and POS, as written in the contract."], ["gradcap", "Handover and support", "We go through the handover with you, step by step."]],
-   [["code", "Le code source complet", "Le menu, le tableau de bord et la fidélité."], ["globe", "Le domaine scaniha.com", "Là où le produit tourne aujourd'hui."], ["chart", "La console d'administration", "Restaurants, menus et paiements au même endroit."], ["brand", "La marque et le logo", "Nom, logo, visuels et modèles de supports de table."], ["layers", "Les produits", "Menu QR, fidélité et caisse, selon le contrat."], ["gradcap", "Passation et accompagnement", "Nous faisons la passation avec vous, étape par étape."]],
-   [["code", "الكود المصدري كامل", "المنيو، لوحة الإدارة والفيدليتي."], ["globe", "الدومين scaniha.com", "اللي يخدم عليه المنتوج توّا."], ["chart", "لوحة الإدارة", "المطاعم، المنيوات والخلاص الكل في بلاصة وحدة."], ["brand", "الماركة واللوغو", "الاسم، اللوغو، التصاور وموديلات الحوامل."], ["layers", "المنتوجات", "المنيو، الفيدليتي والكاسة، حسب ما يتكتب في العقد."], ["gradcap", "التسليم والمرافقة", "نعملو معاك التسليم خطوة بخطوة."]]
+   [["code", "The full source code", "The menu and the dashboard."], ["globe", "The domain scaniha.com", "Where the product runs today."], ["chart", "The admin console", "Restaurants, menus and payments in one place."], ["brand", "The brand and logo", "Name, logo, visuals and the table stand designs."], ["docs", "Documentation and training", "How the product is built and run, explained to you."], ["gradcap", "Handover and support", "We go through the handover with you, step by step."]],
+   [["code", "Le code source complet", "Le menu et le tableau de bord."], ["globe", "Le domaine scaniha.com", "Là où le produit tourne aujourd'hui."], ["chart", "La console d'administration", "Restaurants, menus et paiements au même endroit."], ["brand", "La marque et le logo", "Nom, logo, visuels et modèles de supports de table."], ["docs", "Documentation et formation", "Comment le produit est construit et géré, expliqué pour vous."], ["gradcap", "Passation et accompagnement", "Nous faisons la passation avec vous, étape par étape."]],
+   [["code", "الكود المصدري كامل", "المنيو ولوحة الإدارة."], ["globe", "الدومين scaniha.com", "اللي يخدم عليه المنتوج توّا."], ["chart", "لوحة الإدارة", "المطاعم، المنيوات والخلاص الكل في بلاصة وحدة."], ["brand", "الماركة واللوغو", "الاسم، اللوغو، التصاور وموديلات الحوامل."], ["docs", "التوثيق والتكوين", "نفسّرولك كيفاش المنتوج مبني وكيفاش يتسيّر."], ["gradcap", "التسليم والمرافقة", "نعملو معاك التسليم خطوة بخطوة."]]
   ],
   alt_menu: ["A Scaniha menu on a phone", "Un menu Scaniha sur un téléphone", "منيو Scaniha في تليفون"],
-  alt_card: ["The loyalty card", "La carte de fidélité", "كارط الفيدليتي"],
-  alt_rewards: ["Rewards bought with points", "Les récompenses échangées contre des points", "الكادوات اللي تتشرى بالنقاط"],
   alt_table: ["A phone with the menu and the QR stand on a café table", "Un téléphone avec le menu et le support QR sur une table de café", "تليفون فيه المنيو وحامل الكود على طاولة في قهوة"],
   priceL: ["Price", "Prix", "السوم"],
   avEy: ["Available now", "Disponible à la reprise", "للبيع توّا"],
@@ -199,8 +173,6 @@ window.PAGE = {
   $("#pts").innerHTML = t("pts").map(([i, b, s]) => row(i, b, s)).join("");
   $("#feats").innerHTML = t("feats").map(([img, k, b, s]) => `<div class="card tile rv"><div class="tx"><span class="mono t">${h(k)}</span><h3>${h(b)}</h3><p>${h(s)}</p></div><div class="ph stage sk"><div class="dev"><img src="assets/img/${img}.webp" alt="${h(t("alt_menu"))}" loading="lazy"></div></div></div>`).join("");
   $("#own6").innerHTML = t("own").map(([b, s], i) => `<li class="rv">${i3(["layers", "wrench", "chart", "key", "social", "coffee"][i])}<div><b>${h(b)}</b><span>${h(s)}</span></div></li>`).join("");
-  $("#cu3").innerHTML = t("cu").map(([b, s], i) => row(["loyalty", "stamp", "gift"][i], b, s)).join("");
-  $("#posl").innerHTML = t("pos").map(([b, s], k) => `<li>${i3(["phone", "card", "users", "app"][k])}<span><b>${h(b)}</b><small>${h(s)}</small></span></li>`).join("");
   $("#sheet").innerHTML = `<div><dt class="mono t">${h(t("priceL"))}</dt><dd><b class="price">${price}</b></dd></div>` + t("sheet").map(([k, v]) => `<div><dt class="mono t">${h(k)}</dt><dd>${h(v)}</dd></div>`).join("");
   $("#dgets").innerHTML = t("pkg").map(([ic, b, d]) => `<li>${i3(ic)}<div><b>${h(b)}</b><span>${h(d)}</span></div></li>`).join("");
   $("#dnext").innerHTML = pt.next.map(x => `<li>${h(x.replace(/\.$/, ""))}</li>`).join("");
