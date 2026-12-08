@@ -48,7 +48,7 @@
     <div class="stage bst"><div class="dev d1"><img src="assets/img/customer-card-cafe.webp" alt="" data-alt="alt_customer_card_cafe" width="390" height="844" fetchpriority="high"></div><div class="dev d2"><img src="assets/img/gift-won.webp" alt="" data-alt="alt_gift_won" width="390" height="844"></div></div>
     <div class="hcb"><span class="pm"><img src="assets/img/pointili-mark.svg" alt="" width="96" height="70"></span><div class="nm"><b class="n">Pointili</b><small data-t="fact1">أبليكاسيون كارط فيدليتي</small><small class="pr n">2 500 DT</small></div><span class="pill live mono t"><span data-t="badgeNow">للبيع توّا</span></span><span class="go"><svg class="ic flip"><use href="#i-arrow"/></svg></span></div>
    </a>
-   <div class="bo"><span class="th"><svg class="sym"><use href="#st"/></svg></span><span class="bt"><b data-t="bdSoonT">مشاريع أخرى في الطريق</b><small data-t="bdSoonS">نحطّوهم هنا كي يجهزو للبيع.</small></span><span class="pill mono t q" data-t="bdSoonP">قريب</span></div>
+   <a class="bo" href="scaniha.html"><span class="th sk"><img src="assets/img/scaniha-mark.png" alt="" width="128" height="119"></span><span class="bt"><b class="n">Scaniha</b><small data-t="fact2">منيو QR للمطاعم والقهاوي</small></span><span class="pill live mono t"><span data-t="badgeNow">للبيع توّا</span></span><span class="go"><svg class="ic flip"><use href="#i-arrow"/></svg></span></a>
    <button class="bo add" type="button" data-open="sell"><span class="th">+</span><span class="bt"><b data-t="bdSellT">عندك مشروع؟</b><small data-t="bdSellS">ابعثهولنا وندرسوه.</small></span><span class="go"><svg class="ic flip"><use href="#i-arrow"/></svg></span></button>
   </div>
  </div>
@@ -68,7 +68,7 @@
 
  <section class="sec" id="projects"><div class="wrap">
   <div class="sh rv"><span class="mono t" data-t="pfEy">المشاريع</span><h2 data-th="pfT">المشاريع <em>المعروضة للبيع.</em></h2><p data-t="pfS">كل مشروع هنا مدروس: يخدم، حاضر للبيع، ويتباع بتسليم كامل.</p></div>
-  <div class="offers">
+  <div class="offers two">
    <article class="card ofr rv">
     <a class="stage ost" href="pointili.html" aria-label="Pointili"><span class="pmark"><img src="assets/img/pointili-mark.svg" alt="" width="96" height="70">Pointili</span><div class="dev"><img src="assets/img/owner-home.webp" alt="" width="390" height="844" loading="lazy"></div><div class="dev"><img src="assets/img/stamped.webp" alt="" width="390" height="844" loading="lazy"></div></a>
     <div class="ob">
@@ -81,7 +81,17 @@
      <div class="cta"><a class="btn gold sm" href="pointili.html"><span data-t="pCta">اكتشف Pointili</span><svg class="ic flip"><use href="#i-arrow"/></svg></a><button class="btn ghost sm" type="button" data-open="demo" data-t="demoBtn">اطلب ديمو خاص</button></div>
     </div>
    </article>
-   <div class="card ofr soon3 rv"><div class="slot"><svg class="sym"><use href="#st"/></svg></div><div class="sb"><span class="pill mono t q" data-t="bdSoonP">قريب</span><b data-t="soonT">مشاريع أخرى في الطريق.</b><span data-t="soonS">المشاريع الجاية نحطّوهم هنا كي يولو يخدمو وعندهم استعمال حقيقي.</span></div></div>
+   <article class="card ofr rv">
+    <a class="stage sk ost" href="scaniha.html" aria-label="Scaniha"><span class="pmark sk"><img src="assets/img/scaniha-mark.png" alt="" width="128" height="119">Scaniha</span><div class="dev"><img src="assets/img/scaniha-menu-b.webp" alt="" width="464" height="1116" loading="lazy"></div><div class="dev"><img src="assets/img/scaniha-card.webp" alt="" width="780" height="1460" loading="lazy"></div></a>
+    <div class="ob">
+     <div class="otop"><span class="pill live mono t"><span data-t="badgeNow">للبيع توّا</span></span><span class="mono t tag" data-t="fact2">منيو QR للمطاعم والقهاوي</span></div>
+     <h3>Scaniha</h3>
+     <p data-t="pDesc2">منيو QR للمطاعم والقهاوي في تونس، مع كارط فيدليتي وكاسة POS.</p>
+     <ul class="tags2" id="sk3"></ul>
+     <p class="price"><span data-t="priceL">السوم</span> <b data-t="priceAsk">نحكيو عليه</b></p>
+     <div class="cta"><a class="btn gold sm" href="scaniha.html"><span data-t="pCta2">اكتشف Scaniha</span><svg class="ic flip"><use href="#i-arrow"/></svg></a><a class="btn ghost sm" data-wa="waSk" data-t="demoBtn">اطلب ديمو خاص</a></div>
+    </div>
+   </article>
    <button class="card ofr add3 rv" type="button" data-open="sell"><span class="slot"><span class="plus">+</span></span><span class="sb"><b data-t="oAddT">مشروعك ينجم يكون من بينهم.</b><span data-t="oAddS">ابعثهولنا في دقيقتين وندرسوه.</span><span class="more"><span data-t="sellBtn">ابعث مشروعك</span><svg class="ic flip"><use href="#i-arrow"/></svg></span></span></button>
   </div>
  </div></section>
@@ -202,6 +212,13 @@ window.PAGE = {
   pLive: ["Live at", "En ligne sur", "تخدم على"],
   priceL: ["Price", "Prix", "السوم"],
   pCta: ["Discover Pointili", "Découvrir Pointili", "اكتشف Pointili"],
+  // Scaniha, project 02 (8 Dec 2026)
+  fact2: ["QR menu for restaurants and cafés", "Menu QR pour restaurants et cafés", "منيو QR للمطاعم والقهاوي"],
+  pDesc2: ["A QR menu for restaurants and cafés in Tunisia, with a loyalty card and a POS.", "Un menu QR pour restaurants et cafés en Tunisie, avec carte de fidélité et caisse POS.", "منيو QR للمطاعم والقهاوي في تونس، مع كارط فيدليتي وكاسة POS."],
+  sk3: [["Live at scaniha.com", "No app to install", "Prices already set for restaurants"], ["En ligne sur scaniha.com", "Aucune application à installer", "Des tarifs déjà en place"], ["تخدم على scaniha.com", "من غير أبليكاسيون", "أسوامها للمطاعم حاضرة"]],
+  priceAsk: ["On request", "Sur demande", "نحكيو عليه"],
+  pCta2: ["Discover Scaniha", "Découvrir Scaniha", "اكتشف Scaniha"],
+  waSk: ["Hello, I would like a private demo of Scaniha.", "Bonjour, je souhaite une démo privée de Scaniha.", "عسلامة، نحب نعمل ديمو خاص على Scaniha."],
   soonT: ["More businesses on the way.", "D'autres projets en route.", "مشاريع أخرى في الطريق."],
   soonS: ["The next ones will be listed here once they are online and in use.", "Les prochains seront présentés ici une fois en ligne et utilisés.", "المشاريع الجاية نحطّوهم هنا كي يولو يخدمو وعندهم استعمال حقيقي."],
   // the Tunisian of the lines below is ChatGPT's (5 Dec 2026), with the sale page's own words kept (مصاريف التشغيل، البراند، ولاّ)
@@ -280,6 +297,7 @@ window.PAGE = {
   $("#sellSteps").innerHTML = t("sellSteps").map(([b, x], i) => `<li>${i3(["launch", "explore", "handshake"][i])}<div><span class="mono">0${i + 1}</span><b>${h(b)}</b><span>${h(x)}</span></div></li>`).join("");
   $("#faqList").innerHTML = [1, 2, 6, 7].map(i => pt.faq[i]).map(([q, a]) => `<details><summary>${h(q)}</summary><p>${h(a)}</p></details>`).join("");
   $("#nums").innerHTML = pt.stats.map(([n, l]) => `<div class="num"><b class="n">${h(n)}</b><span>${h(l)}</span></div>`).join("");
+  $("#sk3").innerHTML = t("sk3").map(x => `<li><svg class="ic"><use href="#i-check"/></svg><span>${h(x)}</span></li>`).join("");
  }
 };
 </script>

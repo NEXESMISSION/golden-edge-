@@ -25,6 +25,7 @@ export default async function handler(req, res) {
     if (b.t === "view") {
       await capi("PageView", base);
       if (row.page && row.page.startsWith("/pointili")) await capi("ViewContent", { ...base, id: base.id && base.id + "-vc", data: { content_name: "Pointili", content_type: "product" } });
+      if (row.page && row.page.startsWith("/scaniha")) await capi("ViewContent", { ...base, id: base.id && base.id + "-vc", data: { content_name: "Scaniha", content_type: "product" } });
     } else if (b.t === "click" && /^(wa|call):/.test(row.label || "")) {
       await capi("Contact", { ...base, data: { content_name: row.label } });
     }

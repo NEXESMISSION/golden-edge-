@@ -833,3 +833,22 @@ html[dir=rtl] .dk{padding:0 16px 0 20px}
 
 /* gold gradient words: the dots under ي (and other low marks) sit below the inline box and were not painted («فى»). Pad the painted area, not the layout (6 Dec) */
 html .gt,html h1 em,html h2 em,html h3 em,html .phero .h1b em,html .sellbox h2 em,html .msn h2 em,html .deal .neg,html[lang=ar] h1 em,html[lang=ar] h2 em,html[lang=ar] h3 em{padding-block:.14em .34em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+/* ── Scaniha (8 Dec): project 02 gets its own orange stage, as Pointili has its purple one ── */
+.stage.sk{background:radial-gradient(62% 52% at 50% 44%,rgba(249,115,22,.5),transparent 74%),radial-gradient(80% 46% at 50% 110%,rgba(250,204,21,.16),transparent 70%),linear-gradient(180deg,#3b1d0d,#170b06)}
+.stage.sk .dev{background:linear-gradient(145deg,#b8652c,#140a06 22%,#140a06 78%,#7a3a14)}
+.pmark.sk{color:#C2410C}
+.pmark.sk img{width:22px}
+.bo1 .pm.sk img,.bo .th img{width:26px;height:auto}
+a.bo{transition:border-color .25s}
+a.bo:hover{border-color:rgba(235,211,160,.5)}
+a.bo .go{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--goldgrad);color:var(--plum);font-size:17px;transition:transform .25s}
+a.bo:hover .go{transform:translateX(4px)}html[dir=rtl] a.bo:hover .go{transform:translateX(-4px)}
+a.bo .th.sk{background:#fff;border-color:transparent}
+a.bo .pill{flex:none;font-size:10.5px;padding:6px 11px;white-space:nowrap}
+.tags2{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:9px}
+.tags2 li{display:flex;gap:10px;align-items:center;color:var(--lilac);font-size:14.5px}
+.tags2 .ic{color:var(--gold2);flex:none;font-size:17px}
+.bo small.pr{color:#F3E2B8;font-weight:700}
+@media (min-width:1101px){ .offers.two{grid-template-columns:1fr 1fr .8fr} }
+@media (max-width:420px){ a.bo .pill{display:none} }

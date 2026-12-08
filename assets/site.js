@@ -38,7 +38,7 @@ if (foot) foot.innerHTML = `<div class="wrap">
  <div class="cols">
   <div><a href="index.html" class="wm one" data-wm></a><p data-t="footLine"></p></div>
   <div><h2 class="fh" data-t="fStudio"></h2><a href="index.html#what" data-t="fWhat"></a><a href="index.html#us" data-t="fWhy"></a><a href="index.html#how" data-t="fHow"></a><a href="index.html#sell" data-t="navSell"></a><a href="index.html#faq" data-t="fQ"></a></div>
-  <div><h2 class="fh" data-t="navProjects"></h2><a href="pointili.html">Pointili</a><a href="https://www.pointili.online" target="_blank" rel="noopener"><span class="n">pointili.online</span><svg class="ic"><use href="#i-up"/></svg></a><a href="https://www.instagram.com/pointili.online/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-insta"/></svg><span class="n">@pointili.online</span></a></div>
+  <div><h2 class="fh" data-t="navProjects"></h2><a href="pointili.html">Pointili</a><a href="scaniha.html">Scaniha</a><a href="https://www.pointili.online" target="_blank" rel="noopener"><span class="n">pointili.online</span><svg class="ic"><use href="#i-up"/></svg></a><a href="https://www.instagram.com/pointili.online/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-insta"/></svg><span class="n">@pointili.online</span></a></div>
   <div><h2 class="fh" data-t="fContact"></h2><a data-wa="waHello"><svg class="ic"><use href="#i-chat"/></svg><span data-t="navCta"></span></a><a href="tel:+21656260697"><svg class="ic"><use href="#i-call"/></svg><span class="n">+216 56 260 697</span></a><small><span lang="ar">العربية</span> · <span lang="fr">Français</span> · <span lang="en">English</span></small></div>
  </div>
  <div class="bot"><span data-t="footCopy"></span><span data-t="footNote"></span></div>
@@ -273,6 +273,7 @@ function loadPixels(cfg, viewId) {
   window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); }; gtag("js", new Date()); gtag("config", cfg.ga4);
  }
  if (page.startsWith("/pointili")) pixel("ViewContent", { content_name: "Pointili", content_type: "product" }, viewId + "-vc");
+ if (page.startsWith("/scaniha")) pixel("ViewContent", { content_name: "Scaniha", content_type: "product" }, viewId + "-vc");
 }
 const viewId = rid(), t0 = Date.now(); let depth = 0, left = false;
 track("view", { n: isNew, e: viewId });
